@@ -1,6 +1,6 @@
-## All API Endpoints sorted after usage in different views
+All API Endpoints sorted after usage in different views
 
-**Home:**
+### Home:
 * GET /books?sort=top-rated
 
 if logged in:
