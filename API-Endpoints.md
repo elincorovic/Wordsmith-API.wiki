@@ -36,3 +36,4 @@ if logged in
 * GET /books or /books?search=something
 * POST /categories
 * GET /categories
+* GET /books?sort=most-popular
