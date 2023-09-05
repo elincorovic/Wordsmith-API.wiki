@@ -8,11 +8,11 @@ if logged in
 
 ### Browse
 * GET /categories
-* GET /books?sort=top-rated or /books?sort=most-popular
+* GET /books?sort=top-rated or /books?sort=most-popular ???
 
 ### Books
-* GET /books?sort=most-popular
-* GET /books?sort=top-rated
+* GET /books?sort=most-popular ???
+* GET /books?sort=top-rated ???
 * GET /books?category=Romance
 
 ### Book
@@ -36,4 +36,4 @@ if logged in
 * GET /books or /books?search=something
 * POST /categories
 * GET /categories
-* GET /books?sort=most-popular
+* GET /books?sort=most-popular ???
