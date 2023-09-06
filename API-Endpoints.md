@@ -24,8 +24,8 @@ if logged in
 * POST /users/:username/add-favourite
 
 ### LogIn/SignUp
-* POST /users/login
-* POST /users/signup
+* POST /auth/login
+* POST /auth/signup
 
 ### Profile
 * GET /users/:username
