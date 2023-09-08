@@ -28,8 +28,8 @@ if logged in
 * POST /auth/signup
 
 ### Profile
-* GET /users/:username
-* PUT /users/:username
+* GET /users/me
+* PUT /users/me
 
 ### Admin Section
 * POST /books
