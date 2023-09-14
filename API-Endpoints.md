@@ -19,7 +19,6 @@ if logged in
 * GET /books/:bookId
 * GET /books/:bookId/pdf (for downloading and reading online)
 * POST /reviews
-* GET /reviews/:bookId
 * GET /users/:username/image (for icons in reviews)
 * POST /users/:username/add-favourite
 
