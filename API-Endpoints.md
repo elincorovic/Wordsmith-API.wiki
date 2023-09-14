@@ -25,6 +25,7 @@ All API Endpoints
 * POST /users/:username/add-favourite
 * GET /users/me ✅
 * PUT /users/me ✅
+* POST /users/change-password ✅
 
 ### Auth 
 * POST /auth/login ✅
