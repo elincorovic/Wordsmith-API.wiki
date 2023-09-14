@@ -3,16 +3,16 @@ All API Endpoints
 ### Books
 * GET /books?sort=top-rated
 * GET /books?sort=most-popular
-* GET /books?category=Romance
+* GET /books?category=Romance ✅
 * GET /books?search=something
-* GET /books/:bookId
+* GET /books/:bookId ✅
 * GET /books/:bookId/pdf (for downloading and reading online)
 * POST /books
 * PUT /books/:bookId
 * DELETE /books/:bookId
 
 ### Categories
-* GET /categories
+* GET /categories ✅
 * POST /categories
 * PUT /categories/:categoryId
 * DELETE /categories/:categoryId
@@ -23,9 +23,9 @@ All API Endpoints
 ### Users
 * GET /users/:username/image
 * POST /users/:username/add-favourite
-* GET /users/me
-* PUT /users/me
+* GET /users/me ✅
+* PUT /users/me ✅
 
-### Auth
-* POST /auth/login
-* POST /auth/signup
+### Auth 
+* POST /auth/login ✅
+* POST /auth/signup ✅
