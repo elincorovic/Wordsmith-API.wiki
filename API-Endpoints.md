@@ -1,38 +1,31 @@
-All API Endpoints sorted after usage in different views
-
-### Home
-* GET /books?sort=top-rated
-
-if logged in
-* GET /users/:username/image
-
-### Browse
-* GET /categories
-* GET /books?sort=top-rated or /books?sort=most-popular
+All API Endpoints 
 
 ### Books
-* GET /books?sort=most-popular
 * GET /books?sort=top-rated
+* GET /books?sort=most-popular
 * GET /books?category=Romance
-
-### Book
+* GET /books?search=something
 * GET /books/:bookId
 * GET /books/:bookId/pdf (for downloading and reading online)
+* POST /books
+* PUT /books/:bookId
+* DELETE /books/:bookId
+
+### Categories
+* GET /categories
+* POST /categories
+* PUT /categories/:categoryId
+* DELETE /categories/:categoryId
+
+### Reviews
 * POST /reviews
-* GET /users/:username/image (for icons in reviews)
+
+### Users
+* GET /users/:username/image
 * POST /users/:username/add-favourite
-
-### LogIn/SignUp
-* POST /auth/login
-* POST /auth/signup
-
-### Profile
 * GET /users/me
 * PUT /users/me
 
-### Admin Section
-* POST /books
-* GET /books or /books?search=something
-* POST /categories
-* GET /categories
-* GET /books?sort=most-popular
+### Auth
+* POST /auth/login
+* POST /auth/signup
