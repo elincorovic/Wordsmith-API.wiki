@@ -21,7 +21,7 @@ All API Endpoints
 * POST /reviews
 
 ### Users
-* GET /users/:username/image
+* GET /users/images/:filename
 * POST /users/:username/add-favourite
 * GET /users/me ✅
 * PUT /users/me ✅
