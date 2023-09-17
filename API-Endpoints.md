@@ -5,11 +5,11 @@ All API Endpoints
 * GET /books?sort=most-popular
 * GET /books?category=Romance ✅
 * GET /books?search=something
-* GET /books/:bookId ✅
-* GET /books/:bookId/pdf (for downloading and reading online)
+* GET /books/:slug ✅
+* GET /books/pdf/:filename (for downloading and reading online)
 * POST /books ✅
-* PUT /books/:bookId
-* DELETE /books/:bookId
+* PUT /books/:slug
+* DELETE /books/:slug
 
 ### Categories
 * GET /categories ✅
