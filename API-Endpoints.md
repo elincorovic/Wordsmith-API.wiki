@@ -10,12 +10,14 @@ All API Endpoints
 * POST /books ✅
 * PUT /books/:slug
 * DELETE /books/:slug
+* GET /books/images/:filename
 
 ### Categories
 * GET /categories ✅
 * POST /categories
 * PUT /categories/:categoryId
 * DELETE /categories/:categoryId
+* GET /categories/images/:filename
 
 ### Reviews
 * POST /reviews
