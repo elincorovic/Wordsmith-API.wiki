@@ -7,7 +7,7 @@ All API Endpoints
 * GET /books?search=something
 * GET /books/:bookId ✅
 * GET /books/:bookId/pdf (for downloading and reading online)
-* POST /books
+* POST /books ✅
 * PUT /books/:bookId
 * DELETE /books/:bookId
 
