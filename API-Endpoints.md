@@ -14,10 +14,10 @@ All API Endpoints
 
 ### Categories
 * GET /categories ✅
-* POST /categories
+* POST /categories ✅
 * PATCH /categories/:categoryId
 * DELETE /categories/:categoryId
-* GET /categories/images/:filename
+* GET /categories/images/:filename ✅
 
 ### Reviews
 * POST /reviews
