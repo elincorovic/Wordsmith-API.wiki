@@ -6,16 +6,16 @@ All API Endpoints
 * GET /books?category=Romance ✅
 * GET /books?search=something
 * GET /books/:slug ✅
-* GET /books/pdf/:filename (for downloading and reading online)
+* GET /books/pdfs/:filename (for downloading and reading online) ✅
 * POST /books ✅
-* PUT /books/:slug
-* DELETE /books/:slug
-* GET /books/images/:filename
+* PATCH /books/:slug ✅
+* DELETE /books/:slug ✅
+* GET /books/images/:filename ✅
 
 ### Categories
 * GET /categories ✅
 * POST /categories
-* PUT /categories/:categoryId
+* PATCH /categories/:categoryId
 * DELETE /categories/:categoryId
 * GET /categories/images/:filename
 
@@ -26,7 +26,7 @@ All API Endpoints
 * GET /users/images/:filename
 * POST /users/:username/add-favourite
 * GET /users/me ✅
-* PUT /users/me ✅
+* PATCH /users/me ✅
 * POST /users/change-password ✅
 
 ### Auth 
