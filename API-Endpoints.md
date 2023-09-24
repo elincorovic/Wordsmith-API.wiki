@@ -23,11 +23,12 @@ All API Endpoints
 * POST /reviews
 
 ### Users
-* GET /users/images/:filename
+* GET /users/images/:filename ✅
 * POST /users/:username/add-favourite
 * GET /users/me ✅
 * PATCH /users/me ✅
 * POST /users/change-password ✅
+* DELETE /users/me
 
 ### Auth 
 * POST /auth/login ✅
