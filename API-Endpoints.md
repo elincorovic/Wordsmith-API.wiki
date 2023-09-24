@@ -15,7 +15,7 @@ All API Endpoints
 ### Categories
 * GET /categories ✅
 * POST /categories ✅
-* PATCH /categories/:title
+* PATCH /categories/:title ✅
 * DELETE /categories/:title ✅
 * GET /categories/images/:filename ✅
 
