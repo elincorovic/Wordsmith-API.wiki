@@ -20,7 +20,8 @@ All API Endpoints
 * GET /categories/images/:filename ✅
 
 ### Ratings
-* POST /ratings
+* POST /ratings ✅
+* POST /ratings/:slug ✅
 
 ### Users
 * GET /users/images/:filename ✅
