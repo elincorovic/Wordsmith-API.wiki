@@ -25,7 +25,9 @@ All API Endpoints
 
 ### Users
 * GET /users/images/:filename ✅
-* POST /users/:username/add-favourite
+* GET /users/me/favourites
+* POST /users/me/favourites
+* DELETE /users/me/favourites/:slug
 * GET /users/me ✅
 * PATCH /users/me ✅
 * POST /users/change-password ✅
