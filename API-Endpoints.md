@@ -31,7 +31,7 @@ All API Endpoints
 * GET /users/me ✅
 * PATCH /users/me ✅
 * POST /users/change-password ✅
-* DELETE /users/me
+* DELETE /users/me ✅
 
 ### Auth 
 * POST /auth/login ✅
