@@ -19,8 +19,8 @@ All API Endpoints
 * DELETE /categories/:title ✅
 * GET /categories/images/:filename ✅
 
-### Reviews
-* POST /reviews
+### Ratings
+* POST /ratings
 
 ### Users
 * GET /users/images/:filename ✅
