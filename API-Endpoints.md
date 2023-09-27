@@ -7,5 +7,5 @@ To access the docs start the sever:
 and open the following link:
 [http://localhost:8080/api](http://localhost:8080/api)
 
-### API Endpoints left to implement:
+### API Endpoints left to implement
 * GET /books?sort=most-popular
