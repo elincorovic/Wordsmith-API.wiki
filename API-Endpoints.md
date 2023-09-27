@@ -1,7 +1,7 @@
 All API Endpoints 
 
 ### Books
-* GET /books?sort=top-rated
+* GET /books?sort=best-rating
 * GET /books?sort=most-popular
 * GET /books?category=Romance ✅
 * GET /books?search=something
