@@ -4,7 +4,7 @@ All API Endpoints
 * GET /books?sort=best-rating ✅
 * GET /books?sort=most-popular
 * GET /books?category=Romance ✅
-* GET /books?search=something
+* GET /books?search=something ✅
 * GET /books/:slug ✅
 * GET /books/pdfs/:filename (for downloading and reading online) ✅
 * POST /books ✅
